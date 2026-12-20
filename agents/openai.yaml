@@ -1,0 +1,4 @@
+interface:
+  display_name: "Data Visualization Design"
+  short_description: "Choose, specify, and review clear data visualizations"
+  default_prompt: "Use $data-visualization-design to choose a chart for my data and audience, explain the design decisions, and check for misleading presentation."
